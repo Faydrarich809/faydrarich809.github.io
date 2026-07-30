@@ -1,1 +1,0 @@
-# murxcut-blip.github.io
